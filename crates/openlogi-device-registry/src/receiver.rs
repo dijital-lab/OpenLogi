@@ -121,6 +121,13 @@ pub const RECEIVERS: &[ReceiverDescriptor] = &[
         ReceiverBrand::Lightspeed,
         ReceiverProtocol::Unifying,
     ),
+    // Lightspeed receiver bundled with the G915 TKL; Solaar drives it the same
+    // way as c541/c547.
+    ReceiverDescriptor::logitech(
+        0xc545,
+        ReceiverBrand::Lightspeed,
+        ReceiverProtocol::Unifying,
+    ),
     // Lightspeed receiver, verified with a G915 (WPID 0x407c) and G502 X.
     ReceiverDescriptor::logitech(
         0xc547,
